@@ -34,7 +34,7 @@ SQL errors can be organized into four categories:
 | :---------- | :-: | :---
 | **Ambiguous database object**
 |             | 1   | [Ambiguous column](wiki/Error-definitions#ambiguous-column)
-|             | 2   | [Ambiguous function](wiki/Error-definitions#ambiguous-function)
+|             | 2   | [Ambiguous function](wiki/Error-definitions#ambiguous-column)
 | **Undefined database object**
 |             | 3   | [Undefined column](wiki/Error-definitions)
 |             | 4   | [Undefined function](wiki/Error-definitions)
