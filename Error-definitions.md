@@ -14,7 +14,7 @@ No assumptions about student intent are made at this level.
 ---
 
 # Schema definition
-For the following queries, we will be referencing the following schema, adapted from Miedema et Al [^miedema_identifying2022].
+For the following queries, we will be referencing the following schema, adapted from Miedema et Al [1].
 Underlined attributes collectively form the primary key for each table.
 
 | Table name | Attributes                          |
@@ -135,4 +135,4 @@ Complications often indicate partial understanding or overgeneralization of SQL 
 - The distinction between *semantic* and *logic* errors hinges on whether the data demand is required for detection.
 
 # References
-[^miedema_identifying2018]: Miedema, Daphne, Efthimia Aivaloglou, and George Fletcher. "Identifying SQL misconceptions of novices: Findings from a think-aloud study." ACM Inroads 13.1 (2022): 52-65. https://dx.doi.org/10.1145/3514214
+[1] Miedema, Daphne, Efthimia Aivaloglou, and George Fletcher. "Identifying SQL misconceptions of novices: Findings from a think-aloud study." ACM Inroads 13.1 (2022): 52-65. https://dx.doi.org/10.1145/3514214
