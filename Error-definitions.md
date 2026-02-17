@@ -1,5 +1,3 @@
-# Error Definitions
-
 This document defines the four top-level SQL error categories adopted in this repository.
 
 Definitions are grounded in **observable properties of queries**, with criteria chosen to remain suitable for **automated detection** while preserving **pedagogical interpretability**.
@@ -11,8 +9,6 @@ Unless explicitly stated otherwise, definitions rely solely on:
 
 No assumptions about student intent are made at this level.
 
----
-
 # Schema definition
 For the following queries, we will be referencing the following schema, adapted from Miedema et Al [1].
 Underlined attributes collectively form the primary key for each table.
@@ -23,8 +19,6 @@ Underlined attributes collectively form the primary key for each table.
 | store      | <ins>sID</ins>, sName, street, city |
 | product    | <ins>pID</ins>, pName, suffix       |
 | inventory  | <ins>sID</ins>, <ins>pID</ins>, date, quantity, unit_price |
-
----
 
 # Syntax Errors
 
@@ -78,8 +72,6 @@ FROM customer, store
 ```
 
 
----
-
 # Semantic Errors
 
 **Definition.**  
@@ -93,8 +85,6 @@ A *semantic error* occurs when a SQL query is syntactically valid and executable
 
 **Pedagogical interpretation.**  
 These errors often signal misconceptions about logical conditions, boolean reasoning, or the meaning of operators in SQL.
-
----
 
 # Logic Errors
 
@@ -110,8 +100,6 @@ A *logic error* occurs when a SQL query is syntactically and semantically valid,
 **Pedagogical interpretation.**  
 Logic errors reflect misunderstandings of the problem requirements, relational reasoning, or the mapping between natural language requests and SQL constructs.
 
----
-
 # Complications
 
 **Definition.**  
@@ -125,8 +113,6 @@ A *complication* occurs when a SQL query **satisfies the data demand**, but does
 
 **Pedagogical interpretation.**  
 Complications often indicate partial understanding or overgeneralization of SQL constructs, and provide opportunities for feedback focused on readability, efficiency, and idiomatic query formulation.
-
----
 
 # Notes on Category Boundaries
 
