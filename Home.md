@@ -1,10 +1,8 @@
-# SQL Error Taxonomy
-
 This repository provides a lightweight SQL error taxonomy aimed at supporting uniform error classification in educational and automated settings.
 
-It is based on the taxonomy proposed by Taipalus et al. [^taipalus_errors_complication_2018], with revisions introduced in our work to address ambiguities and limitations encountered when applying the taxonomy in automated SQL error-detection pipelines. The revised taxonomy refines error definitions, clarifies labels, and improves suitability for algorithmic classification.
+It is based on the taxonomy proposed by Taipalus et al. [1], with revisions introduced in our work to address ambiguities and limitations encountered when applying the taxonomy in automated SQL error-detection pipelines. The revised taxonomy refines error definitions, clarifies labels, and improves suitability for algorithmic classification.
 
-## Top-level categories
+# Top-level categories
 
 SQL errors can be organized into four categories:
 
@@ -26,75 +24,75 @@ SQL errors can be organized into four categories:
    - *Data demand:* List all cities in which stores are located, without repetitions.  
    - Even though the query returns the correct result, using `GROUP BY` (instead of `SELECT DISTINCT`) just to remove duplicate values is both less efficient and harder to read.
 
-## Taxonomy
+# Taxonomy
 
-**Error definitions:** see [`ERROR_DEFINITIONS.md`](ERROR_DEFINITIONS.md)
+**Error definitions:** see [Error Definitions](wiki/Error-definitions).
 
 
-### Syntax errors
+## Syntax errors
 | Subcategory | ID  | Name
 | :---------- | :-: | :---
 | **Ambiguous database object**
-|             | 1   | [Ambiguous column](ERROR_DEFINITIONS.md#ambiguous-column)
-|             | 2   | [Ambiguous function](ERROR_DEFINITIONS.md#ambiguous-function)
+|             | 1   | [Ambiguous column](wiki/Error-definitions#ambiguous-column)
+|             | 2   | [Ambiguous function](wiki/Error-definitions#ambiguous-function)
 | **Undefined database object**
-|             | 3   | [Undefined column](ERROR_DEFINITIONS.md)
-|             | 4   | [Undefined function](ERROR_DEFINITIONS.md)
-|             | 5   | [Undefined parameter](ERROR_DEFINITIONS.md)
-|             | 6   | [Undefined object](ERROR_DEFINITIONS.md)
-|             | 7   | [Invalid schema name](ERROR_DEFINITIONS.md)
-|             |     | [Misspellings](ERROR_DEFINITIONS.md)
-|             |     | [Synonyms](ERROR_DEFINITIONS.md)
-|             |     | [Omitting quotes around character data](ERROR_DEFINITIONS.md)
+|             | 3   | [Undefined column](wiki/Error-definitions)
+|             | 4   | [Undefined function](wiki/Error-definitions)
+|             | 5   | [Undefined parameter](wiki/Error-definitions)
+|             | 6   | [Undefined object](wiki/Error-definitions)
+|             | 7   | [Invalid schema name](wiki/Error-definitions)
+|             |     | [Misspellings](wiki/Error-definitions)
+|             |     | [Synonyms](wiki/Error-definitions)
+|             |     | [Omitting quotes around character data](wiki/Error-definitions)
 | **Data type mismatch**
-|             |     | [Failure to specify column name twice](ERROR_DEFINITIONS.md)
-|             |     | [Data type mismatch](ERROR_DEFINITIONS.md)
+|             |     | [Failure to specify column name twice](wiki/Error-definitions)
+|             |     | [Data type mismatch](wiki/Error-definitions)
 | **Illegal aggregate function placement**
-|             |     | [Using aggregate function outside SELECT or HAVING](ERROR_DEFINITIONS.md)
-|             |     | [Grouping error: aggregate functions cannot be nested](ERROR_DEFINITIONS.md)
+|             |     | [Using aggregate function outside SELECT or HAVING](wiki/Error-definitions)
+|             |     | [Grouping error: aggregate functions cannot be nested](wiki/Error-definitions)
 | **Illegal or insufficient grouping**
-|             |     | [Grouping error: extraneous or omitted grouping column](ERROR_DEFINITIONS.md)
-|             |     | [Strange HAVING: HAVING without GROUP BY](ERROR_DEFINITIONS.md)
+|             |     | [Grouping error: extraneous or omitted grouping column](wiki/Error-definitions)
+|             |     | [Strange HAVING: HAVING without GROUP BY](wiki/Error-definitions)
 | **Common syntax error**
-|             |     | [Confusing function with function parameter](ERROR_DEFINITIONS.md)
-|             |     | [Using WHERE twice](ERROR_DEFINITIONS.md)
-|             |     | [Omitting the FROM clause](ERROR_DEFINITIONS.md)
-|             |     | [Comparison with NULL](ERROR_DEFINITIONS.md)
-|             |     | [Omitting the semicolon](ERROR_DEFINITIONS.md)
-|             |     | [Date time field overflow](ERROR_DEFINITIONS.md)
-|             |     | [Duplicate clause](ERROR_DEFINITIONS.md)
-|             |     | [Using an undefined correlation name](ERROR_DEFINITIONS.md)
-|             |     | [Too many columns in subquery](ERROR_DEFINITIONS.md)
-|             |     | [Confusing table names with column names](ERROR_DEFINITIONS.md)
-|             |     | [Restriction in SELECT clause (e.g., SELECT fee >10)](ERROR_DEFINITIONS.md)
-|             |     | [Projection in WHERE clause (e.g., WHERE firstname, surname)](ERROR_DEFINITIONS.md)
-|             |     | [Confusing the order of keywords (e.g., FROM customer SELECT fee)](ERROR_DEFINITIONS.md)
-|             |     | [Confusing the logic of keywords (e.g. grouping instead of ordering)](ERROR_DEFINITIONS.md)
-|             |     | [Confusing the syntax of keywords (e.g., LIKE ('A,' 'B'))](ERROR_DEFINITIONS.md)
-|             |     | [Omitting commas](ERROR_DEFINITIONS.md)
-|             |     | [Curly, square or unmatched brackets](ERROR_DEFINITIONS.md)
-|             |     | [IS where not applicable](ERROR_DEFINITIONS.md)
-|             |     | [Nonstandard keywords or standard keywords in wrong context](ERROR_DEFINITIONS.md)
-|             |     | [Nonstandard operators (e.g., &&, \|\| or ==)](ERROR_DEFINITIONS.md)
-|             |     | [Additional semicolon](ERROR_DEFINITIONS.md)
+|             |     | [Confusing function with function parameter](wiki/Error-definitions)
+|             |     | [Using WHERE twice](wiki/Error-definitions)
+|             |     | [Omitting the FROM clause](wiki/Error-definitions)
+|             |     | [Comparison with NULL](wiki/Error-definitions)
+|             |     | [Omitting the semicolon](wiki/Error-definitions)
+|             |     | [Date time field overflow](wiki/Error-definitions)
+|             |     | [Duplicate clause](wiki/Error-definitions)
+|             |     | [Using an undefined correlation name](wiki/Error-definitions)
+|             |     | [Too many columns in subquery](wiki/Error-definitions)
+|             |     | [Confusing table names with column names](wiki/Error-definitions)
+|             |     | [Restriction in SELECT clause (e.g., SELECT fee >10)](wiki/Error-definitions)
+|             |     | [Projection in WHERE clause (e.g., WHERE firstname, surname)](wiki/Error-definitions)
+|             |     | [Confusing the order of keywords (e.g., FROM customer SELECT fee)](wiki/Error-definitions)
+|             |     | [Confusing the logic of keywords (e.g. grouping instead of ordering)](wiki/Error-definitions)
+|             |     | [Confusing the syntax of keywords (e.g., LIKE ('A,' 'B'))](wiki/Error-definitions)
+|             |     | [Omitting commas](wiki/Error-definitions)
+|             |     | [Curly, square or unmatched brackets](wiki/Error-definitions)
+|             |     | [IS where not applicable](wiki/Error-definitions)
+|             |     | [Nonstandard keywords or standard keywords in wrong context](wiki/Error-definitions)
+|             |     | [Nonstandard operators (e.g., &&, \|\| or ==)](wiki/Error-definitions)
+|             |     | [Additional semicolon](wiki/Error-definitions)
 
 
-### Semantic errors
+## Semantic errors
 | Subcategory | ID  | Name
 | :---------- | :-: | :---
 |             |     | 
 
-### Logic errors
+## Logic errors
 | Subcategory | ID  | Name
 | :---------- | :-: | :---
 |             |     | 
 
-### Complications
+## Complications
 | Subcategory | ID  | Name
 | :---------- | :-: | :---
 |             |     | 
 
 
-## References
+# References
 
-[^taipalus_errors_complication_2018]: Toni Taipalus, Mikko Siponen, and Tero Vartiainen. 2018. *Errors and Complications in SQL Query Formulation.* ACM Trans. Comput. Educ. 18, 3, Article 15 (September 2018), 29 pages. https://doi.org/10.1145/3231712
+[1] Toni Taipalus, Mikko Siponen, and Tero Vartiainen. 2018. *Errors and Complications in SQL Query Formulation.* ACM Trans. Comput. Educ. 18, 3, Article 15 (September 2018), 29 pages. https://doi.org/10.1145/3231712
